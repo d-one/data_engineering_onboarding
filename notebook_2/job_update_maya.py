@@ -12,7 +12,7 @@ last_initial = name_parts[1][0].lower() if len(name_parts) > 1 else ""
 
 user_prefix = f"{first_name}_{last_initial}"
 
-CATALOG_NAME = f"data_eng_{user_prefix}"
+CATALOG_NAME = f"sandbox_grc"
 SCHEMA_NAME = f"{user_prefix}"
 
 # Stage Maya Lin practice change & promotion
