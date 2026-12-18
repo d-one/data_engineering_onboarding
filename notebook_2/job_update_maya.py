@@ -8,9 +8,9 @@ spark = SparkSession.builder.getOrCreate()
 user_email = spark.sql("SELECT current_user()").collect()[0][0]
 name_parts = re.sub(r'[^a-zA-Z0-9 ]', ' ', user_email.split('@')[0]).split()
 first_name = name_parts[0].lower()
-last_initial = name_parts[1][0].lower() if len(name_parts) > 1 else ""
+last_name = name_parts[1].lower() 
 
-user_prefix = f"{first_name}_{last_initial}"
+user_prefix = f"{first_name}_{last_name}"
 
 CATALOG_NAME = f"sandbox_grc"
 SCHEMA_NAME = f"{user_prefix}"
